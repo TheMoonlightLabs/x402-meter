@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "x402-meter"
+version = "0.1.0"
+description = "Dual-rail x402 v2 (HTTP-402 crypto micropayments) + owner-ready Stripe metered billing SDK, CLI, and Cloudflare Worker gateway."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "TheMoonlightLabs"}]
+keywords = ["x402", "http-402", "stripe", "metering", "micropayments", "base", "usdc"]
+
+[project.scripts]
+x402-meter = "x402_meter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["x402_meter*"]
